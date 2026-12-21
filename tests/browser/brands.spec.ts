@@ -1,0 +1,23 @@
+import { test, expect } from '@playwright/test';
+test('brand queue loads 20 logos, scrolls, pauses and links to collections', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await page.goto('/');
+  const track = page.locator('.brand-track');
+  const group = page.locator('.brand-group').first();
+  await expect(group.locator('img')).toHaveCount(20);
+  await group.locator('img').evaluateAll((imgs: HTMLImageElement[]) => Promise.all(imgs.map(i => i.decode())));
+  const before = await track.evaluate(e => getComputedStyle(e).transform);
+  await expect.poll(() => track.evaluate(e => getComputedStyle(e).transform)).not.toBe(before);
+  await page.locator('.brand-marquee').hover();
+  await expect(track).toHaveCSS('animation-play-state', 'paused');
+  await page.addStyleTag({ content: '.brand-track{animation:none!important;width:100%}.brand-group{display:grid;grid-template-columns:repeat(5,1fr);width:100%}.brand-group[aria-hidden=true]{display:none}' });
+  await page.locator('.brand-marquee').screenshot({ path: 'docs/screenshots/brand-logos.png' });
+  await page.reload();
+  await page.setViewportSize({ width: 390, height: 844 });
+  await expect(group.locator('img')).toHaveCount(20);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await expect(track).toHaveCSS('animation-name', 'none');
+  await group.getByRole('link', { name: 'Nike', exact: true }).click();
+  await expect(page).toHaveURL(/\/brands\/nike$/);
+});

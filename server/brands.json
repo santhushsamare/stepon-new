@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Yonex",
+    "slug": "yonex",
+    "logo": "/media/brands/yonex.svg",
+    "source": "https://cdn.worldvectorlogo.com/logos/yonex.svg"
+  },
+  {
+    "name": "Molten",
+    "slug": "molten",
+    "logo": "/media/brands/molten.svg",
+    "source": "https://cdn.worldvectorlogo.com/logos/molten.svg"
+  },
+  {
+    "name": "Li-Ning",
+    "slug": "li-ning",
+    "logo": "/media/brands/li-ning.svg",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/14.0.0/icons/lining.svg"
+  },
+  {
+    "name": "Adidas",
+    "slug": "adidas",
+    "logo": "/media/brands/adidas.svg",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/14.0.0/icons/adidas.svg"
+  },
+  {
+    "name": "Nike",
+    "slug": "nike",
+    "logo": "/media/brands/nike.svg",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/14.0.0/icons/nike.svg"
+  },
+  {
+    "name": "Wilson",
+    "slug": "wilson",
+    "logo": "/media/brands/wilson.svg",
+    "source": "https://cdn.worldvectorlogo.com/logos/wilson.svg"
+  },
+  {
+    "name": "Puma",
+    "slug": "puma",
+    "logo": "/media/brands/puma.svg",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/14.0.0/icons/puma.svg"
+  },
+  {
+    "name": "Reebok",
+    "slug": "reebok",
+    "logo": "/media/brands/reebok.svg",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/14.0.0/icons/reebok.svg"
+  },
+  {
+    "name": "ASICS",
+    "slug": "asics",
+    "logo": "/media/brands/asics.svg",
+    "source": "https://cdn.worldvectorlogo.com/logos/asics.svg"
+  },
+  {
+    "name": "Under Armour",
+    "slug": "under-armour",
+    "logo": "/media/brands/underarmour.svg",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/14.0.0/icons/underarmour.svg"
+  },
+  {
+    "name": "New Balance",
+    "slug": "new-balance",
+    "logo": "/media/brands/new-balance.svg",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/14.0.0/icons/newbalance.svg"
+  },
+  {
+    "name": "Fila",
+    "slug": "fila",
+    "logo": "/media/brands/fila.svg",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/14.0.0/icons/fila.svg"
+  },
+  {
+    "name": "Head",
+    "slug": "head",
+    "logo": "/media/brands/head.svg",
+    "source": "https://cdn.worldvectorlogo.com/logos/head.svg"
+  },
+  {
+    "name": "Umbro",
+    "slug": "umbro",
+    "logo": "/media/brands/umbro.svg",
+    "source": "https://cdn.worldvectorlogo.com/logos/umbro.svg"
+  },
+  {
+    "name": "Mizuno",
+    "slug": "mizuno",
+    "logo": "/media/brands/mizuno.svg",
+    "source": "https://cdn.worldvectorlogo.com/logos/mizuno.svg"
+  },
+  {
+    "name": "Speedo",
+    "slug": "speedo",
+    "logo": "/media/brands/speedo.svg",
+    "source": "https://cdn.worldvectorlogo.com/logos/speedo.svg"
+  },
+  {
+    "name": "Jordan",
+    "slug": "jordan",
+    "logo": "/media/brands/jordan.svg",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/14.0.0/icons/jordan.svg"
+  },
+  {
+    "name": "The North Face",
+    "slug": "the-north-face",
+    "logo": "/media/brands/thenorthface.svg",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/14.0.0/icons/thenorthface.svg"
+  },
+  {
+    "name": "Converse",
+    "slug": "converse",
+    "logo": "/media/brands/converse.svg",
+    "source": "https://cdn.worldvectorlogo.com/logos/converse.svg"
+  },
+  {
+    "name": "Champion",
+    "slug": "champion",
+    "logo": "/media/brands/champion.svg",
+    "source": "https://cdn.worldvectorlogo.com/logos/champion.svg"
+  }
+]
